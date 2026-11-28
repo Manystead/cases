@@ -1,0 +1,21 @@
+{
+  "case": "peer-correction",
+  "expected": {
+    "read_bookmark": 3,
+    "visible": [
+      "A",
+      "B",
+      "C"
+    ],
+    "withdrawn": [],
+    "logical_writes": 1
+  },
+  "answer": "Resume from 1. Resuming from 3 skips B, the peer's edition. After the replay your position is 3, and your own write has been counted once.",
+  "licence": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "short": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Manystead, https://manystead.com",
+    "source": "https://manystead.com/discover/cases/peer-correction"
+  }
+}

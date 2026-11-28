@@ -1,0 +1,19 @@
+{
+  "case": "lost-response",
+  "expected": {
+    "read_bookmark": 1,
+    "visible": [
+      "A"
+    ],
+    "withdrawn": [],
+    "logical_writes": 1
+  },
+  "answer": "Nothing happens twice. The retry carries the same operation name, r1, so it returns the receipt for the same edition, A. One edition is visible and one write is counted.",
+  "licence": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "short": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Manystead, https://manystead.com",
+    "source": "https://manystead.com/discover/cases/lost-response"
+  }
+}

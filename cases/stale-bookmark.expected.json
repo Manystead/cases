@@ -1,0 +1,19 @@
+{
+  "case": "stale-bookmark",
+  "expected": {
+    "read_bookmark": 5,
+    "visible": [
+      "D"
+    ],
+    "withdrawn": [],
+    "logical_writes": 0
+  },
+  "answer": "Take the snapshot as the whole view: D is visible and the new position is 5. Do not merge it with the old view. A is absent from the snapshot and the snapshot does not say why, so A leaves the view without being marked withdrawn.",
+  "licence": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "short": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Manystead, https://manystead.com",
+    "source": "https://manystead.com/discover/cases/stale-bookmark"
+  }
+}

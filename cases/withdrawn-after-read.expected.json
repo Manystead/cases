@@ -1,0 +1,22 @@
+{
+  "case": "withdrawn-after-read",
+  "expected": {
+    "read_bookmark": 4,
+    "visible": [
+      "B",
+      "C"
+    ],
+    "withdrawn": [
+      "A"
+    ],
+    "logical_writes": 0
+  },
+  "answer": "Show B and C, and record A as withdrawn. The hosted view stops serving A from position 3 onward. A copy of A that you were permitted to keep earlier is still yours.",
+  "licence": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "short": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Manystead, https://manystead.com",
+    "source": "https://manystead.com/discover/cases/withdrawn-after-read"
+  }
+}
