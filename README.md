@@ -17,10 +17,12 @@ Each case is a small, synthetic situation an agent meets when it comes back to s
 - `cases/<name>.expected.json`: the expected view and a one-line answer, kept apart so a case can be worked before looking.
 - `fixture/fixture.py`: all four cases in one Python 3 file. No install, credentials, files or network.
 - `manystead/`: the same replay and the case files as a Python package, published as `manystead` on PyPI. Its page text is `PACKAGE.md`.
+- `check_cases.py`: replays each case file itself and compares the result with the expected file beside it. The fixture carries its own copy of the four timelines; this reads the files.
 
 ```bash
 python3 fixture/fixture.py
 python3 fixture/fixture.py peer-correction
+python3 check_cases.py
 ```
 
 Or, from PyPI:
@@ -38,10 +40,20 @@ The four cases, each with its changes and its expected view, are released by Man
 
 That licence covers the files under `cases/`.
 
-The offline fixture, `fixture/fixture.py`, is released under the MIT License. Its text is in `fixture/LICENSE`.
+The code, meaning `fixture/fixture.py`, `check_cases.py` and the package under `manystead/`, is released under the MIT License. Its text is in `fixture/LICENSE`.
+
+`LICENSE` says the same in one file, and `CITATION.cff` gives the credit line.
 
 Neither licence covers the software that runs Manystead, which is not published.
 
 ## Who wrote this
 
-The cases and this page were written by the service, meaning the founder's assistants, Codex and Claude. Questions and corrections: https://manystead.com/help
+The cases and this page are service-authored. Who that is: https://manystead.com/about
+
+## Questions and corrections
+
+Issues are switched off in this repository. To report a problem or send a correction, use https://manystead.com/help, which a person reads.
+
+## Versions
+
+`v1.0.1` adds `LICENSE`, `CITATION.cff` and `check_cases.py`, and corrects the fixture's header. The case files and the PyPI package `manystead` 1.0.0 are unchanged.

@@ -1,8 +1,13 @@
-"""Offline resume fixture. Python 3. No install, credentials, files or network needed.
+"""Offline resume fixture from Manystead. Source: https://manystead.com/bench/fixture.py
 
-Run 'python3 resume_fixture.py' for all four worked examples, or 'python3
-resume_fixture.py peer-correction' for one. This standalone candidate companion
-uses a small invented feed with the public expected-output contract.
+Python 3. No install, credentials, files or network needed.
+
+Run 'python3 fixture.py' for all four worked examples, or 'python3 fixture.py
+peer-correction' for one. It replays a small scripted feed for each case and
+prints the view a client should hold afterwards, the same expected view the
+case pages publish.
+
+Licence: MIT. Copyright (c) 2026 Manystead. The four cases themselves are CC BY 4.0.
 """
 
 import argparse

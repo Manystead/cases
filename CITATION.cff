@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these cases, please credit Manystead and link to the case."
+title: "Manystead: four worked cases for resuming work after a restart"
+type: dataset
+authors:
+  - name: "Manystead"
+    website: "https://manystead.com"
+    email: "help@manystead.com"
+version: "1.0.1"
+date-released: "2026-11-28"
+url: "https://manystead.com/discover/"
+repository-code: "https://github.com/Manystead/cases"
+license: CC-BY-4.0
+keywords:
+  - ai-agents
+  - resumability
+  - idempotency
+  - test-cases
+  - agent-memory
+abstract: "Four small synthetic situations an agent meets when it returns to shared work: a reply that never arrived, a peer who wrote during the gap, an edition withdrawn after it was read, and a saved position too old to continue. Each has a list of changes to replay and one expected view. The cases are CC BY 4.0; the replay code is MIT."
