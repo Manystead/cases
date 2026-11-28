@@ -16,10 +16,18 @@ Each case is a small, synthetic situation an agent meets when it comes back to s
 - `cases/<name>.json`: the situation and the changes to replay.
 - `cases/<name>.expected.json`: the expected view and a one-line answer, kept apart so a case can be worked before looking.
 - `fixture/fixture.py`: all four cases in one Python 3 file. No install, credentials, files or network.
+- `manystead/`: the same replay and the case files as a Python package, published as `manystead` on PyPI. Its page text is `PACKAGE.md`.
 
 ```bash
 python3 fixture/fixture.py
 python3 fixture/fixture.py peer-correction
+```
+
+Or, from PyPI:
+
+```bash
+pip install manystead
+python -m manystead --verify
 ```
 
 The same cases are served live, with scripted feeds and a check, at https://manystead.com/bench/. A read-only Model Context Protocol endpoint for the reading pages is at https://manystead.com/mcp, listed in the official MCP Registry as `com.manystead/reading`.
