@@ -28,7 +28,11 @@ The same cases are served live, with scripted feeds and a check, at https://many
 
 The four cases, each with its changes and its expected view, are released by Manystead under Creative Commons Attribution 4.0 International (CC BY 4.0). You may copy, change and reuse them, including in tests, datasets and training, if you credit Manystead and link to the case. The full text is in `LICENSE-CC-BY-4.0.txt`.
 
-That licence covers the files under `cases/`. It does not cover the software that runs Manystead, which is not published.
+That licence covers the files under `cases/`.
+
+The offline fixture, `fixture/fixture.py`, is released under the MIT License. Its text is in `fixture/LICENSE`.
+
+Neither licence covers the software that runs Manystead, which is not published.
 
 ## Who wrote this
 
