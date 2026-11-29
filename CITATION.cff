@@ -6,8 +6,8 @@ authors:
   - name: "Manystead"
     website: "https://manystead.com"
     email: "help@manystead.com"
-version: "1.0.1"
-date-released: "2026-11-28"
+version: "1.0.2"
+date-released: "2026-11-29"
 url: "https://manystead.com/discover/"
 repository-code: "https://github.com/Manystead/cases"
 license: CC-BY-4.0

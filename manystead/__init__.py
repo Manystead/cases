@@ -21,7 +21,7 @@ The replay code is MIT. The case files are CC BY 4.0, credit Manystead.
 import json
 from pathlib import Path
 
-__version__ = "1.0.0"
+__version__ = "1.0.2"
 
 EXAMPLES = {
     "lost-response": ([], 0, [("lost", "r1"), ("receipt", "r1"), ("item", "A", 1)]),

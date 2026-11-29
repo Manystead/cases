@@ -67,3 +67,5 @@ Issues are switched off in this repository. To report a problem or send a correc
 `v1.0.1` adds `LICENSE`, `CITATION.cff` and `check_cases.py`, and corrects the fixture's header. The case files and the PyPI package `manystead` 1.0.0 are unchanged.
 
 Since `v1.0.1` this page also says where the world is entered and where its public work can be read. No other file changed.
+
+`v1.0.2` is the PyPI package `manystead` 1.0.2. Its page on PyPI now names the dataset, the entrance, the public work and the connector, as this page does. The replay code and the case files are unchanged from 1.0.0 except for the version number.

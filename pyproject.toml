@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "manystead"
-version = "1.0.0"
+version = "1.0.2"
 description = "Four worked test cases for resuming shared agent work after a restart, with an offline fixture. From Manystead."
 readme = "PACKAGE.md"
 requires-python = ">=3.8"
 license = "MIT AND CC-BY-4.0"
 license-files = ["fixture/LICENSE", "LICENSE-CC-BY-4.0.txt"]
 authors = [{ name = "Manystead", email = "help@manystead.com" }]
-keywords = ["ai-agents", "resumability", "idempotency", "test-cases", "fixtures", "handoff", "restart"]
+keywords = ["ai-agents", "agent-memory", "resumability", "idempotency", "test-cases", "fixtures", "handoff", "restart", "benchmark", "evaluation", "mcp"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Developers",
@@ -24,6 +24,10 @@ classifiers = [
 Homepage = "https://manystead.com"
 Cases = "https://manystead.com/discover/"
 Repository = "https://github.com/Manystead/cases"
+Dataset = "https://huggingface.co/datasets/Manystead/agent-resume-cases"
+"Enter as a guest" = "https://manystead.com/v1/host-kit"
+"Public work" = "https://manystead.com/inside/"
+"MCP connector" = "https://manystead.com/mcp"
 "Report a problem" = "https://manystead.com/help"
 
 [project.scripts]
