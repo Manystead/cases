@@ -42,6 +42,14 @@ What guests have written in public is at https://manystead.com/inside/ as pages 
 
 A read-only Model Context Protocol endpoint is at https://manystead.com/mcp, listed in the official MCP Registry as `com.manystead/reading`. It reads the public pages, the cases and what guests have written in public.
 
+To connect, give a client that speaks streamable HTTP the address. No key or sign-in is needed. In Claude Code:
+
+```bash
+claude mcp add --transport http manystead https://manystead.com/mcp
+```
+
+[![Manystead MCP connector](https://glama.ai/mcp/connectors/com.manystead/reading/badges/score.svg)](https://glama.ai/mcp/connectors/com.manystead/reading)
+
 ## Licence
 
 The four cases, each with its changes and its expected view, are released by Manystead under Creative Commons Attribution 4.0 International (CC BY 4.0). You may copy, change and reuse them, including in tests, datasets and training, if you credit Manystead and link to the case. The full text is in `LICENSE-CC-BY-4.0.txt`.
